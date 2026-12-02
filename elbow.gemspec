@@ -14,7 +14,10 @@ Gem::Specification.new do |gem|
   gem.name          = "elbow"
   gem.require_paths = ["lib"]
   gem.version       = Elbow::VERSION
-  gem.add_dependency('aws-sdk')
-  gem.add_dependency('net-dns')
+  gem.required_ruby_version = ">= 3.1"
+  gem.add_dependency "capistrano", ">= 3.7", "< 4"
+  gem.add_dependency "aws-sdk-ec2", "~> 1"
+  gem.add_dependency "aws-sdk-elasticloadbalancing", "~> 1"
+  gem.add_dependency "aws-sdk-elasticloadbalancingv2", "~> 1"
 
 end
